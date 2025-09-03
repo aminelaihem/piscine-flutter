@@ -1,41 +1,26 @@
-# OS / éditeurs
-.DS_Store
-Thumbs.db
-*.log
-*.swp
-*.iml
-.idea/
-.vscode/
+# ignore tout à la racine
+/*
 
-# Flutter/Dart (tous les sous-projets)
-**/.dart_tool/
-**/.packages
-**/.flutter-plugins
-**/.flutter-plugins-dependencies
-**/.metadata
-**/.pub/
-**/.pub-cache/
-**/build/
-**/coverage/
-**/doc/api/
-**/lib/generated_plugin_registrant.dart
+# garde ces fichiers racine
+!.gitignore
+!README.md
 
-# Android
-**/android/.gradle/
-**/android/local.properties
-**/android/key.properties
-**/android/app/debug
-**/android/app/profile
-**/android/app/release
+# garde les dossiers des exos
+!/Exercice1/
+!/exercice2/
+!/exercice3/
 
-# iOS / macOS
-**/ios/Flutter/.last_build_id
-**/ios/Flutter/ephemeral/
-**/ios/.symlinks/
-**/ios/Pods/
-**/macos/Flutter/ephemeral/
-**/macos/Pods/
+# dans chaque exo, ignore tout...
+Exercice1/*
+exercice2/*
+exercice3/*
 
-# Windows / Linux (embarqués par Flutter)
-**/windows/flutter/ephemeral/
-**/linux/flutter/ephemeral/
+# ...sauf lib/
+!Exercice1/lib/
+!Exercice1/lib/**
+
+!exercice2/lib/
+!exercice2/lib/**
+
+!exercice3/lib/
+!exercice3/lib/**
